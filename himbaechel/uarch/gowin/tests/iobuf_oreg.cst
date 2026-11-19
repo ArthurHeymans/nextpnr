@@ -1,0 +1,6 @@
+IO_LOC "clk" D11;
+IO_LOC "data" B11;
+IO_LOC "enable" G11;
+IO_LOC "pad" C11;
+IO_LOC "sense" G10;
+IO_PORT "pad" IO_TYPE=LVCMOS33 DRIVE=8 OREG_IN_IOB=ON;

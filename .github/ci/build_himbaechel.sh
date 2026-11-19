@@ -33,6 +33,7 @@ function run_tests {
     export PATH=${GITHUB_WORKSPACE}/.yosys/bin:$PATH
     NEXTPNR_HIMBAECHEL=$(pwd)/build/nextpnr-himbaechel python3 himbaechel/uarch/gowin/tests/alu_ff.py
     NEXTPNR_HIMBAECHEL=$(pwd)/build/nextpnr-himbaechel python3 himbaechel/uarch/gowin/tests/independent_ff.py
+    NEXTPNR_HIMBAECHEL=$(pwd)/build/nextpnr-himbaechel python3 himbaechel/uarch/gowin/tests/iobuf_oreg.py
     python3 himbaechel/uarch/gowin/tests/bram_timing.py
     python3 himbaechel/uarch/gowin/tests/cell_timing_test.py
     python3 himbaechel/uarch/gowin/tests/timing_reload_test.py

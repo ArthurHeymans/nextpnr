@@ -277,7 +277,11 @@ struct GowinCstReader
                         std::string attr = "&";
                         attr += match_attr[1];
                         boost::algorithm::to_upper(attr);
-                        ci->setAttr(ctx->id(attr), 1);
+                        // A packing directive, not an electrical pad attribute.
+                        if (attr == "&OREG_IN_IOB=ON")
+                            ci->setAttr(id_OREG_IN_IOB, 1);
+                        else
+                            ci->setAttr(ctx->id(attr), 1);
                         attr_val = match_attr[2];
                     }
                 }
